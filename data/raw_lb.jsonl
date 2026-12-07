@@ -1,0 +1,117 @@
+{"kind": "info", "inst": "CFLP25x120-s1", "opt": 124791.0, "opt_proven": true, "inc": 160188.0, "weak_status": "Solution limit reached", "n_bin": 3025, "dist": 243, "limit": 10.0, "scipy": 124791.0, "ref_seconds": 7.29}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 2, "warm": true, "limit": 10.0, "obj": 159998.0, "proven_sub": true, "seconds": 0.38, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 5, "warm": true, "limit": 10.0, "obj": 159768.0, "proven_sub": true, "seconds": 0.171, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 10, "warm": true, "limit": 10.0, "obj": 157983.0, "proven_sub": true, "seconds": 0.351, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 10, "warm": false, "limit": 10.0, "obj": 157983.0, "proven_sub": true, "seconds": 0.799, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 20, "warm": true, "limit": 10.0, "obj": 150578.0, "proven_sub": true, "seconds": 7.005, "nodes": 15, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 40, "warm": true, "limit": 10.0, "obj": 141180.0, "proven_sub": true, "seconds": 5.225, "nodes": 253, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 40, "warm": false, "limit": 10.0, "obj": 141180.0, "proven_sub": true, "seconds": 5.044, "nodes": 134, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 80, "warm": true, "limit": 10.0, "obj": 135903.0, "proven_sub": false, "seconds": 10.015, "nodes": 833, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 80, "warm": false, "limit": 10.0, "obj": 135903.0, "proven_sub": false, "seconds": 10.008, "nodes": 875, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s1", "k": 160, "warm": true, "limit": 10.0, "obj": 125775.0, "proven_sub": false, "seconds": 10.006, "nodes": 86, "status": "Time limit reached"}
+{"kind": "info", "inst": "CFLP25x120-s2", "opt": 128833.0, "opt_proven": true, "inc": 169779.0, "weak_status": "Solution limit reached", "n_bin": 3025, "dist": 237, "limit": 10.0, "scipy": 128833.0, "ref_seconds": 26.97}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 2, "warm": true, "limit": 10.0, "obj": 169628.0, "proven_sub": true, "seconds": 0.432, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 5, "warm": true, "limit": 10.0, "obj": 169346.0, "proven_sub": true, "seconds": 0.147, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 10, "warm": true, "limit": 10.0, "obj": 168680.0, "proven_sub": true, "seconds": 0.141, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 10, "warm": false, "limit": 10.0, "obj": 168680.0, "proven_sub": true, "seconds": 0.257, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 20, "warm": true, "limit": 10.0, "obj": 167726.0, "proven_sub": true, "seconds": 7.161, "nodes": 106, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 40, "warm": true, "limit": 10.0, "obj": 158309.0, "proven_sub": false, "seconds": 10.008, "nodes": 249, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 40, "warm": false, "limit": 10.0, "obj": 158309.0, "proven_sub": false, "seconds": 10.005, "nodes": 246, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 80, "warm": true, "limit": 10.0, "obj": 147337.0, "proven_sub": false, "seconds": 10.009, "nodes": 3, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 80, "warm": false, "limit": 10.0, "obj": 147337.0, "proven_sub": false, "seconds": 10.007, "nodes": 4, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s2", "k": 160, "warm": true, "limit": 10.0, "obj": 132496.0, "proven_sub": false, "seconds": 10.016, "nodes": 86, "status": "Time limit reached"}
+{"kind": "info", "inst": "CFLP25x120-s3", "opt": 125193.0, "opt_proven": true, "inc": 186868.0, "weak_status": "Solution limit reached", "n_bin": 3025, "dist": 235, "limit": 10.0, "scipy": 125193.0, "ref_seconds": 17.29}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 2, "warm": true, "limit": 10.0, "obj": 186624.0, "proven_sub": true, "seconds": 0.48, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 5, "warm": true, "limit": 10.0, "obj": 186394.0, "proven_sub": true, "seconds": 0.245, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 10, "warm": true, "limit": 10.0, "obj": 176555.0, "proven_sub": true, "seconds": 0.293, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 10, "warm": false, "limit": 10.0, "obj": 176555.0, "proven_sub": true, "seconds": 0.316, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 20, "warm": true, "limit": 10.0, "obj": 168246.0, "proven_sub": true, "seconds": 3.723, "nodes": 5, "status": "Optimal"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 40, "warm": true, "limit": 10.0, "obj": 160140.0, "proven_sub": false, "seconds": 10.007, "nodes": 131, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 40, "warm": false, "limit": 10.0, "obj": 160140.0, "proven_sub": false, "seconds": 10.01, "nodes": 145, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 80, "warm": true, "limit": 10.0, "obj": 145139.0, "proven_sub": false, "seconds": 10.008, "nodes": 119, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 80, "warm": false, "limit": 10.0, "obj": 145139.0, "proven_sub": false, "seconds": 10.005, "nodes": 127, "status": "Time limit reached"}
+{"kind": "step", "inst": "CFLP25x120-s3", "k": 160, "warm": true, "limit": 10.0, "obj": 133378.0, "proven_sub": false, "seconds": 10.039, "nodes": 206, "status": "Time limit reached"}
+{"kind": "info", "inst": "GAP10x120-s1", "opt": 1796.0, "opt_proven": true, "inc": 2036.0, "weak_status": "Solution limit reached", "n_bin": 1200, "dist": 94, "limit": 10.0, "scipy": 1795.9999999999934, "ref_seconds": 4.92}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 2, "warm": true, "limit": 10.0, "obj": 2036.0, "proven_sub": true, "seconds": 0.044, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 5, "warm": true, "limit": 10.0, "obj": 2026.0, "proven_sub": true, "seconds": 0.176, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 10, "warm": true, "limit": 10.0, "obj": 1996.0, "proven_sub": true, "seconds": 1.734, "nodes": 23, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 10, "warm": false, "limit": 10.0, "obj": 1996.0, "proven_sub": true, "seconds": 2.779, "nodes": 46, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 20, "warm": true, "limit": 10.0, "obj": 1945.0, "proven_sub": true, "seconds": 2.287, "nodes": 41, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 40, "warm": true, "limit": 10.0, "obj": 1865.0, "proven_sub": true, "seconds": 2.269, "nodes": 53, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 40, "warm": false, "limit": 10.0, "obj": 1865.0, "proven_sub": true, "seconds": 2.16, "nodes": 53, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 80, "warm": true, "limit": 10.0, "obj": 1799.0, "proven_sub": true, "seconds": 4.915, "nodes": 289, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 80, "warm": false, "limit": 10.0, "obj": 1799.0, "proven_sub": true, "seconds": 4.586, "nodes": 325, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s1", "k": 160, "warm": true, "limit": 10.0, "obj": 1796.0, "proven_sub": true, "seconds": 8.246, "nodes": 647, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x120-s2", "opt": 1857.0, "opt_proven": true, "inc": 2076.0, "weak_status": "Solution limit reached", "n_bin": 1200, "dist": 92, "limit": 10.0, "scipy": 1857.0, "ref_seconds": 10.13}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 2, "warm": true, "limit": 10.0, "obj": 2072.0, "proven_sub": true, "seconds": 0.03, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 5, "warm": true, "limit": 10.0, "obj": 2058.0, "proven_sub": true, "seconds": 0.131, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 10, "warm": true, "limit": 10.0, "obj": 2022.0, "proven_sub": true, "seconds": 2.049, "nodes": 9, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 10, "warm": false, "limit": 10.0, "obj": 2022.0, "proven_sub": true, "seconds": 2.182, "nodes": 9, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 20, "warm": true, "limit": 10.0, "obj": 1971.0, "proven_sub": true, "seconds": 2.955, "nodes": 118, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 40, "warm": true, "limit": 10.0, "obj": 1912.0, "proven_sub": true, "seconds": 5.129, "nodes": 351, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 40, "warm": false, "limit": 10.0, "obj": 1912.0, "proven_sub": true, "seconds": 5.349, "nodes": 351, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 80, "warm": true, "limit": 10.0, "obj": 1859.0, "proven_sub": true, "seconds": 8.893, "nodes": 1614, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 80, "warm": false, "limit": 10.0, "obj": 1859.0, "proven_sub": true, "seconds": 8.704, "nodes": 1614, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s2", "k": 160, "warm": true, "limit": 10.0, "obj": 1857.0, "proven_sub": true, "seconds": 4.763, "nodes": 259, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x120-s3", "opt": 1873.0, "opt_proven": true, "inc": 2039.0, "weak_status": "Solution limit reached", "n_bin": 1200, "dist": 68, "limit": 10.0, "scipy": 1872.9999999998904, "ref_seconds": 3.45}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 2, "warm": true, "limit": 10.0, "obj": 2035.0, "proven_sub": true, "seconds": 0.073, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 5, "warm": true, "limit": 10.0, "obj": 2025.0, "proven_sub": true, "seconds": 0.156, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 10, "warm": true, "limit": 10.0, "obj": 2000.0, "proven_sub": true, "seconds": 1.224, "nodes": 12, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 10, "warm": false, "limit": 10.0, "obj": 2000.0, "proven_sub": true, "seconds": 1.309, "nodes": 12, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 20, "warm": true, "limit": 10.0, "obj": 1967.0, "proven_sub": true, "seconds": 4.632, "nodes": 366, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 40, "warm": true, "limit": 10.0, "obj": 1913.0, "proven_sub": true, "seconds": 4.714, "nodes": 281, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 40, "warm": false, "limit": 10.0, "obj": 1913.0, "proven_sub": true, "seconds": 4.789, "nodes": 281, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 80, "warm": true, "limit": 10.0, "obj": 1873.0, "proven_sub": true, "seconds": 2.344, "nodes": 7, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 80, "warm": false, "limit": 10.0, "obj": 1873.0, "proven_sub": true, "seconds": 4.874, "nodes": 75, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s3", "k": 160, "warm": true, "limit": 10.0, "obj": 1873.0, "proven_sub": true, "seconds": 2.163, "nodes": 3, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x120-s4", "opt": 1788.0, "opt_proven": true, "inc": 1914.0, "weak_status": "Solution limit reached", "n_bin": 1200, "dist": 68, "limit": 10.0, "scipy": 1788.0000000000005, "ref_seconds": 8.32}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 2, "warm": true, "limit": 10.0, "obj": 1911.0, "proven_sub": true, "seconds": 0.039, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 5, "warm": true, "limit": 10.0, "obj": 1903.0, "proven_sub": true, "seconds": 0.086, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 10, "warm": true, "limit": 10.0, "obj": 1883.0, "proven_sub": true, "seconds": 1.271, "nodes": 27, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 10, "warm": false, "limit": 10.0, "obj": 1883.0, "proven_sub": true, "seconds": 1.303, "nodes": 27, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 20, "warm": true, "limit": 10.0, "obj": 1846.0, "proven_sub": true, "seconds": 1.491, "nodes": 27, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 40, "warm": true, "limit": 10.0, "obj": 1806.0, "proven_sub": true, "seconds": 1.782, "nodes": 83, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 40, "warm": false, "limit": 10.0, "obj": 1806.0, "proven_sub": true, "seconds": 1.788, "nodes": 81, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 80, "warm": true, "limit": 10.0, "obj": 1788.0, "proven_sub": true, "seconds": 8.143, "nodes": 761, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 80, "warm": false, "limit": 10.0, "obj": 1788.0, "proven_sub": true, "seconds": 8.362, "nodes": 761, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x120-s4", "k": 160, "warm": true, "limit": 10.0, "obj": 1788.0, "proven_sub": true, "seconds": 8.713, "nodes": 1904, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x60-s1", "opt": 988.0, "opt_proven": true, "inc": 1078.0, "weak_status": "Solution limit reached", "n_bin": 600, "dist": 46, "limit": 3.0, "scipy": 987.9999999999993, "ref_seconds": 2.51}
+{"kind": "step", "inst": "GAP10x60-s1", "k": 5, "warm": true, "limit": 3.0, "obj": 1060.0, "proven_sub": true, "seconds": 0.021, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s1", "k": 10, "warm": true, "limit": 3.0, "obj": 1047.0, "proven_sub": true, "seconds": 0.946, "nodes": 9, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s1", "k": 20, "warm": true, "limit": 3.0, "obj": 1028.0, "proven_sub": true, "seconds": 2.525, "nodes": 335, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s1", "k": 40, "warm": true, "limit": 3.0, "obj": 994.0, "proven_sub": true, "seconds": 2.068, "nodes": 42, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x60-s2", "opt": 989.0, "opt_proven": true, "inc": 1046.0, "weak_status": "Solution limit reached", "n_bin": 600, "dist": 48, "limit": 3.0, "scipy": 989.0000000002653, "ref_seconds": 1.4}
+{"kind": "step", "inst": "GAP10x60-s2", "k": 5, "warm": true, "limit": 3.0, "obj": 1046.0, "proven_sub": true, "seconds": 0.194, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s2", "k": 10, "warm": true, "limit": 3.0, "obj": 1031.0, "proven_sub": true, "seconds": 1.778, "nodes": 11, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s2", "k": 20, "warm": true, "limit": 3.0, "obj": 1015.0, "proven_sub": true, "seconds": 2.941, "nodes": 126, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s2", "k": 40, "warm": true, "limit": 3.0, "obj": 994.0, "proven_sub": true, "seconds": 2.525, "nodes": 102, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x60-s3", "opt": 953.0, "opt_proven": true, "inc": 1122.0, "weak_status": "Solution limit reached", "n_bin": 600, "dist": 56, "limit": 3.0, "scipy": 952.9999999999964, "ref_seconds": 0.86}
+{"kind": "step", "inst": "GAP10x60-s3", "k": 5, "warm": true, "limit": 3.0, "obj": 1097.0, "proven_sub": true, "seconds": 0.016, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s3", "k": 10, "warm": true, "limit": 3.0, "obj": 1062.0, "proven_sub": true, "seconds": 0.08, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s3", "k": 20, "warm": true, "limit": 3.0, "obj": 1015.0, "proven_sub": true, "seconds": 0.433, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s3", "k": 40, "warm": true, "limit": 3.0, "obj": 963.0, "proven_sub": true, "seconds": 0.652, "nodes": 1, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x60-s4", "opt": 945.0, "opt_proven": true, "inc": 1084.0, "weak_status": "Solution limit reached", "n_bin": 600, "dist": 56, "limit": 3.0, "scipy": 945.0000000000001, "ref_seconds": 0.77}
+{"kind": "step", "inst": "GAP10x60-s4", "k": 5, "warm": true, "limit": 3.0, "obj": 1067.0, "proven_sub": true, "seconds": 0.045, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s4", "k": 10, "warm": true, "limit": 3.0, "obj": 1042.0, "proven_sub": true, "seconds": 0.385, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s4", "k": 20, "warm": true, "limit": 3.0, "obj": 1006.0, "proven_sub": true, "seconds": 0.527, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x60-s4", "k": 40, "warm": true, "limit": 3.0, "obj": 964.0, "proven_sub": false, "seconds": 3.003, "nodes": 52, "status": "Time limit reached"}
+{"kind": "info", "inst": "GAP10x80-s1", "opt": 1182.0, "opt_proven": true, "inc": 1274.0, "weak_status": "Solution limit reached", "n_bin": 800, "dist": 48, "limit": 3.0, "scipy": 1181.999999998838, "ref_seconds": 1.76}
+{"kind": "step", "inst": "GAP10x80-s1", "k": 5, "warm": true, "limit": 3.0, "obj": 1260.0, "proven_sub": true, "seconds": 0.024, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s1", "k": 10, "warm": true, "limit": 3.0, "obj": 1231.0, "proven_sub": true, "seconds": 0.089, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s1", "k": 20, "warm": true, "limit": 3.0, "obj": 1205.0, "proven_sub": true, "seconds": 0.418, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s1", "k": 40, "warm": true, "limit": 3.0, "obj": 1183.0, "proven_sub": true, "seconds": 1.647, "nodes": 1, "status": "Optimal"}
+{"kind": "info", "inst": "GAP10x80-s2", "opt": 1218.0, "opt_proven": true, "inc": 1297.0, "weak_status": "Solution limit reached", "n_bin": 800, "dist": 38, "limit": 3.0, "scipy": 1218.0, "ref_seconds": 6.61}
+{"kind": "step", "inst": "GAP10x80-s2", "k": 5, "warm": true, "limit": 3.0, "obj": 1289.0, "proven_sub": true, "seconds": 0.029, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s2", "k": 10, "warm": true, "limit": 3.0, "obj": 1270.0, "proven_sub": true, "seconds": 0.744, "nodes": 21, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s2", "k": 20, "warm": true, "limit": 3.0, "obj": 1244.0, "proven_sub": true, "seconds": 2.673, "nodes": 152, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s2", "k": 40, "warm": true, "limit": 3.0, "obj": 1222.0, "proven_sub": false, "seconds": 3.008, "nodes": 1, "status": "Time limit reached"}
+{"kind": "info", "inst": "GAP10x80-s3", "opt": 1207.0, "opt_proven": true, "inc": 1350.0, "weak_status": "Solution limit reached", "n_bin": 800, "dist": 54, "limit": 3.0, "scipy": 1206.9999999999993, "ref_seconds": 1.63}
+{"kind": "step", "inst": "GAP10x80-s3", "k": 5, "warm": true, "limit": 3.0, "obj": 1333.0, "proven_sub": true, "seconds": 0.021, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s3", "k": 10, "warm": true, "limit": 3.0, "obj": 1298.0, "proven_sub": true, "seconds": 0.051, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s3", "k": 20, "warm": true, "limit": 3.0, "obj": 1261.0, "proven_sub": true, "seconds": 0.247, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s3", "k": 40, "warm": true, "limit": 3.0, "obj": 1224.0, "proven_sub": false, "seconds": 3.003, "nodes": 12, "status": "Time limit reached"}
+{"kind": "info", "inst": "GAP10x80-s4", "opt": 1251.0, "opt_proven": true, "inc": 1372.0, "weak_status": "Solution limit reached", "n_bin": 800, "dist": 54, "limit": 3.0, "scipy": 1251.0000000000005, "ref_seconds": 3.99}
+{"kind": "step", "inst": "GAP10x80-s4", "k": 5, "warm": true, "limit": 3.0, "obj": 1354.0, "proven_sub": true, "seconds": 0.033, "nodes": 0, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s4", "k": 10, "warm": true, "limit": 3.0, "obj": 1333.0, "proven_sub": true, "seconds": 0.581, "nodes": 3, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s4", "k": 20, "warm": true, "limit": 3.0, "obj": 1291.0, "proven_sub": true, "seconds": 0.374, "nodes": 1, "status": "Optimal"}
+{"kind": "step", "inst": "GAP10x80-s4", "k": 40, "warm": true, "limit": 3.0, "obj": 1259.0, "proven_sub": true, "seconds": 2.666, "nodes": 123, "status": "Optimal"}

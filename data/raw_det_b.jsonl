@@ -1,0 +1,15 @@
+{"inst": "GAP10x150-s2", "variant": "Z", "k": 1, "obj": 2242.0, "n_sub": 4, "nodes": 2, "iters": 1876, "phi_end": 0.995}
+{"inst": "GAP10x150-s2", "variant": "Z", "k": 2, "obj": 2242.0, "n_sub": 6, "nodes": 2, "iters": 2764, "phi_end": 0.9752}
+{"inst": "GAP10x150-s2", "variant": "C", "k": 1, "seed": 1, "fingerprint": "122ce646d724", "final": 2224.0, "nodes": 68, "iters": 38577, "safety": false, "n_a": 60, "n_s": 15, "K": 6}
+{"inst": "GAP10x150-s2", "variant": "C", "k": 2, "seed": 1, "fingerprint": "122ce646d724", "final": 2224.0, "nodes": 68, "iters": 38577, "safety": false, "n_a": 60, "n_s": 15, "K": 6}
+{"inst": "GAP10x150-s2", "variant": "C", "k": 3, "seed": 2, "fingerprint": "33ec2be66eb6", "final": 2224.0, "nodes": 75, "iters": 47016, "safety": false, "n_a": 60, "n_s": 15, "K": 6}
+{"inst": "CFLP25x120-s1", "variant": "Z", "k": 1, "obj": 126029.0, "n_sub": 6, "nodes": 4, "iters": 5086, "phi_end": 0.7213}
+{"inst": "CFLP25x120-s1", "variant": "Z", "k": 2, "obj": 126518.0, "n_sub": 12, "nodes": 8, "iters": 5434, "phi_end": 0.5877}
+{"inst": "CFLP25x120-s1", "variant": "C", "k": 1, "seed": 1, "fingerprint": "9d4465d8b47a", "final": 124804.0, "nodes": 60, "iters": 18967, "safety": false, "n_a": 30, "n_s": 20, "K": 6}
+{"inst": "CFLP25x120-s1", "variant": "C", "k": 2, "seed": 1, "fingerprint": "9d4465d8b47a", "final": 124804.0, "nodes": 60, "iters": 18967, "safety": false, "n_a": 30, "n_s": 20, "K": 6}
+{"inst": "CFLP25x120-s1", "variant": "C", "k": 3, "seed": 2, "fingerprint": "0005a8be5e96", "final": 125042.0, "nodes": 67, "iters": 18010, "safety": false, "n_a": 30, "n_s": 20, "K": 6}
+{"inst": "CFLP40x200-s21", "variant": "Z", "k": 1, "obj": null, "n_sub": 0, "nodes": 0, "iters": 0, "phi_end": null}
+{"inst": "CFLP40x200-s21", "variant": "Z", "k": 2, "obj": 199136.0, "n_sub": 4, "nodes": 1, "iters": 5955, "phi_end": 0.995}
+{"inst": "CFLP40x200-s21", "variant": "C", "k": 1, "seed": 1, "fingerprint": "e91b839a976b", "final": 194011.0, "nodes": 5, "iters": 14871, "safety": false, "n_a": 1, "n_s": 20, "K": 4}
+{"inst": "CFLP40x200-s21", "variant": "C", "k": 2, "seed": 1, "fingerprint": "e91b839a976b", "final": 194011.0, "nodes": 5, "iters": 14871, "safety": false, "n_a": 1, "n_s": 20, "K": 4}
+{"inst": "CFLP40x200-s21", "variant": "C", "k": 3, "seed": 2, "fingerprint": "55bedc7f461d", "final": 194000.0, "nodes": 5, "iters": 11503, "safety": false, "n_a": 1, "n_s": 20, "K": 4}

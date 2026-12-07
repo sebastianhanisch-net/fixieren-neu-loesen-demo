@@ -1,0 +1,32 @@
+{"inst": "CFLP40x200-s1", "T": 40.0, "obj": 194352.0, "proven": false, "dual": 192894.0, "seconds": 40.09, "nodes": 1552, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s2", "T": 40.0, "obj": 203989.0, "proven": false, "dual": 200199.0, "seconds": 40.38, "nodes": 646, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s3", "T": 40.0, "obj": 203376.0, "proven": false, "dual": 201450.0, "seconds": 40.42, "nodes": 1069, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s4", "T": 40.0, "obj": 204597.0, "proven": false, "dual": 199355.0, "seconds": 40.05, "nodes": 398, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s21", "T": 40.0, "obj": 194026.0, "proven": false, "dual": 193991.0, "seconds": 40.01, "nodes": 4977, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s22", "T": 40.0, "obj": 211334.0, "proven": false, "dual": 205266.0, "seconds": 40.08, "nodes": 759, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s23", "T": 40.0, "obj": 194252.0, "proven": false, "dual": 193543.0, "seconds": 40.02, "nodes": 2841, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s24", "T": 40.0, "obj": 189072.0, "proven": true, "dual": 189072.0, "seconds": 23.1, "nodes": 893, "status": "Optimal", "scipy": 189072.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP40x200-s25", "T": 40.0, "obj": 200142.0, "proven": false, "dual": 198836.0, "seconds": 40.03, "nodes": 3466, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s26", "T": 40.0, "obj": 199405.0, "proven": true, "dual": 199405.0, "seconds": 7.76, "nodes": 1, "status": "Optimal", "scipy": 199405.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP40x200-s27", "T": 40.0, "obj": 208334.0, "proven": true, "dual": 208334.0, "seconds": 10.62, "nodes": 273, "status": "Optimal", "scipy": 208334.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP40x200-s28", "T": 40.0, "obj": 201951.0, "proven": false, "dual": 195087.0, "seconds": 40.08, "nodes": 322, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s29", "T": 40.0, "obj": 201659.0, "proven": false, "dual": 196075.0, "seconds": 40.13, "nodes": 372, "status": "Time limit reached"}
+{"inst": "CFLP40x200-s30", "T": 40.0, "obj": 201159.0, "proven": true, "dual": 201159.0, "seconds": 19.1, "nodes": 220, "status": "Optimal", "scipy": 201159.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s1", "T": 60.0, "obj": 124791.0, "proven": true, "dual": 124791.0, "seconds": 7.44, "nodes": 104, "status": "Optimal", "scipy": 124791.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s2", "T": 60.0, "obj": 128833.0, "proven": true, "dual": 128833.0, "seconds": 22.93, "nodes": 1960, "status": "Optimal", "scipy": 128833.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s3", "T": 60.0, "obj": 125193.0, "proven": true, "dual": 125193.00000000012, "seconds": 15.57, "nodes": 1549, "status": "Optimal", "scipy": 125193.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s21", "T": 60.0, "obj": 118717.0, "proven": true, "dual": 118717.00000000001, "seconds": 7.07, "nodes": 193, "status": "Optimal", "scipy": 118717.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s22", "T": 60.0, "obj": 135983.0, "proven": true, "dual": 135983.0, "seconds": 8.55, "nodes": 104, "status": "Optimal", "scipy": 135983.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s23", "T": 60.0, "obj": 118382.0, "proven": true, "dual": 118382.0, "seconds": 7.43, "nodes": 309, "status": "Optimal", "scipy": 118382.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s24", "T": 60.0, "obj": 123302.0, "proven": true, "dual": 123302.0, "seconds": 1.53, "nodes": 1, "status": "Optimal", "scipy": 123302.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s25", "T": 60.0, "obj": 130347.0, "proven": true, "dual": 130347.0, "seconds": 3.88, "nodes": 53, "status": "Optimal", "scipy": 130347.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s26", "T": 60.0, "obj": 131790.0, "proven": true, "dual": 131790.0, "seconds": 31.48, "nodes": 4941, "status": "Optimal", "scipy": 131790.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s27", "T": 60.0, "obj": 130276.0, "proven": true, "dual": 130276.0, "seconds": 35.56, "nodes": 5858, "status": "Optimal", "scipy": 130276.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s28", "T": 60.0, "obj": 135322.0, "proven": true, "dual": 135322.00000000175, "seconds": 28.43, "nodes": 5758, "status": "Optimal", "scipy": 135321.9999999999, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s29", "T": 60.0, "obj": 131675.0, "proven": true, "dual": 131675.0, "seconds": 23.83, "nodes": 4122, "status": "Optimal", "scipy": 131675.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "CFLP25x120-s30", "T": 60.0, "obj": 121302.0, "proven": true, "dual": 121302.0, "seconds": 1.34, "nodes": 1, "status": "Optimal", "scipy": 121302.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "GAP10x150-s1", "T": 60.0, "obj": 2311.0, "proven": true, "dual": 2310.9999999999964, "seconds": 8.51, "nodes": 1650, "status": "Optimal", "scipy": 2310.9999999999586, "scipy_status": 0, "scipy_agree": true}
+{"inst": "GAP10x150-s2", "T": 60.0, "obj": 2224.0, "proven": true, "dual": 2224.0, "seconds": 7.91, "nodes": 1774, "status": "Optimal", "scipy": 2223.9999999999836, "scipy_status": 0, "scipy_agree": true}
+{"inst": "GAP10x150-s3", "T": 60.0, "obj": 2247.0, "proven": true, "dual": 2247.000000000002, "seconds": 10.82, "nodes": 2981, "status": "Optimal", "scipy": 2247.0, "scipy_status": 0, "scipy_agree": true}
+{"inst": "MKP100x5-s1", "T": 60.0, "obj": -42655.0, "proven": true, "dual": -42655.0, "seconds": 1.46, "nodes": 2131, "status": "Optimal", "scipy": -42655.00000000001, "scipy_status": 0, "scipy_agree": true}
+{"inst": "MKP100x5-s2", "T": 60.0, "obj": -43521.0, "proven": true, "dual": -43521.0, "seconds": 2.35, "nodes": 4378, "status": "Optimal", "scipy": -43521.0, "scipy_status": 0, "scipy_agree": true}
