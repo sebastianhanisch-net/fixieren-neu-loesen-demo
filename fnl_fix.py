@@ -2,7 +2,8 @@
 
 Begriffe (die Namen sind Fallen, darum hier einmal festgelegt):
 * **Fixieren (heuristisch, RINS-artig)** nach Danna, Rothberg, Le Pape (2005): Binäre, in denen der Inkumbent (beste bekannte zulässige Lösung)
-  und die Wurzel-LP übereinstimmen, werden auf diesen Wert festgehalten; der Rest bleibt als Teil-MIP. Das kann das Optimum abschneiden:
+  und die Wurzel-LP übereinstimmen, werden zuerst auf ihren Wert im Inkumbenten festgehalten (Übereinstimmung einmal nach dem Vorlauf bestimmt; die Quote
+  kann mehr verlangen); der Rest bleibt als Teil-MIP. Abweichungen von RINS: nur Wurzel-LP, kein Cutoff, eigene Quotenregel, äußere Schleife. Das kann das Optimum abschneiden:
   es ist eine Heuristik, ein „optimal“ des Teil-MIPs gilt nur im Teilraum. Die **Fixierung (exakt, mit Cutoff)** nach reduzierten Kosten ist etwas
   anderes und steht nicht in dieser Demo.
 * **Zufälliges Fixieren:** dieselbe Zahl Binärer, zufällig gewählt, auf die Werte des Inkumbenten.

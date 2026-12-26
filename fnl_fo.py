@@ -1,4 +1,4 @@
-"""Fix-and-Optimize (Idee nach Helber, Sahling 2010; Fensterwahl und Schritt w/2 sind eigene Festlegung) für die Losgrößenplanung (CLSP): ein Zeitfenster aus w Perioden gleitet über den Horizont (Schritt w/2),
+"""Fix-and-Optimize (Idee nach Helber, Sahling; w = 4 mit Schritt 2 entspricht ihrer ressourcenorientierten Zerlegung bei einer Maschine, w = 6 ist eigene Festlegung) für die Losgrößenplanung (CLSP): ein Zeitfenster aus w Perioden gleitet über den Horizont (Schritt w/2),
 die Rüst-Binären außerhalb des Fensters sind auf den Inkumbenten fixiert, die stetigen Variablen bleiben frei; jedes Fenster ist ein Teil-MIP mit Warmstart.
 
 Gezählt wird, ob das Budget für **mindestens einen vollständigen Durchgang** reicht (alle Fenster der Folge einmal bearbeitet); ein erster Test mit 10 s

@@ -109,11 +109,14 @@ with st.expander("So funktioniert das Festhalten und Neulösen", expanded=True):
     st.markdown(
         """
 1. **Inkumbent besorgen.** Der Löser läuft ein Stück der Zeit allein und liefert die **beste bekannte zulässige Lösung** (den Inkumbenten).
-2. **Binäre festhalten.** Beim **Fixieren (RINS-artig)** (Danna, Rothberg, Le Pape 2005) werden die Binären auf ihren Wert im Inkumbenten festgelegt, in denen Inkumbent und die **LP-Relaxation der Wurzel**
-   (das Problem ohne Ganzzahligkeit) übereinstimmen. Beim **zufälligen Fixieren** wird dieselbe Startquote (Zahl) Binärer zufällig gewählt; die Quote wird danach nach der gleichen Regel getrennt angepasst.
+2. **Binäre festhalten.** Beim **Fixieren (RINS-artig)** (nach Danna, Rothberg, Le Pape 2005) werden Binäre auf ihren Wert im Inkumbenten festgelegt, zuerst die, in denen der Inkumbent des Vorlaufs und die **LP-Relaxation der Wurzel**
+   (das Problem ohne Ganzzahligkeit) übereinstimmen. Diese Übereinstimmung wird einmal nach dem Vorlauf bestimmt; verlangt die Quote mehr, kommen weitere, zufällig gewählte Binäre dazu. Beim **zufälligen Fixieren** wird dieselbe Startquote (Zahl) Binärer zufällig gewählt; die Quote wird danach nach der gleichen Regel getrennt angepasst.
 3. **Teil-MIP neu lösen.** Der Löser löst das kleinere Problem, mit dem Inkumbenten als **Warmstart**; ist das Ergebnis besser, ersetzt es den Inkumbenten. Der Anteil festgehaltener Binärer (Quote, bezogen auf alle Binären des Problems) wird angepasst:
    war das Teil-MIP bewiesen ohne Verbesserung, wird weniger festgehalten, lief es in die Zeitgrenze, mehr.
-4. **Es kann das Optimum abschneiden.** Wer Binäre festhält, schließt Lösungen aus. Das Teil-MIP ist nur im Teilraum optimal. Die **exakte Fixierung mit Cutoff** (ein gültiger Wert einer bekannten Lösung) ist ein anderes Verfahren und nicht Thema dieser Seite.
+4. **Es kann das Optimum abschneiden.** Wer Binäre festhält, schließt Lösungen aus. Das Teil-MIP ist nur im Teilraum optimal. Die **exakte Fixierung nach reduzierten Kosten** (mit dem Wert einer bekannten Lösung als Schranke) ist ein anderes Verfahren und nicht Thema dieser Seite.
+
+*Abstand zu RINS:* In der Beschreibung bei Berthold (2006, Abschnitt 4.2) stammt die LP-Lösung vom jeweiligen Knoten des Branch-and-Bound-Baums, und das Teil-MIP bekommt eine Zielwertschranke (Cutoff) und eine Knotengrenze.
+Hier gibt es nur die Wurzel-LP, keinen Cutoff (nur einen Warmstart; übernommen wird nur ein besseres Ergebnis), eine Zeitgrenze statt der Knotengrenze, eine eigene Quotenregel und eine äußere Schleife nach einem Vorlauf.
 
 *Name verwechselbar:* **Fixieren** meint hier das Festlegen von Binären im Teilproblem, nicht das Festlegen einer Lösung. **Polishing** (Rothberg 2007) ist ein Verfahren *im* Löser (Lösungspool, Kombination von Lösungen) und wird hier nicht gebaut;
 **Crossover** meint bei Innere-Punkte-Verfahren für lineare Programme den Übergang zu einer Basislösung, nicht das Kreuzen von Lösungen wie in genetischen Algorithmen.
@@ -414,7 +417,7 @@ with tab_lb:
 with tab_fo:
     st.markdown("## 🪟 E6 Fix-and-Optimize: Fenster w")
     st.markdown(
-        "**Fix-and-Optimize** (Idee nach Helber, Sahling 2010; die Fensterwahl hier ist eigene Festlegung) ist für Losgrößenplanung (CLSP: wie viel in welcher Periode produzieren, mit Rüstzeiten): ein Zeitfenster aus **w Perioden** gleitet über den Horizont, "
+        "**Fix-and-Optimize** (Idee nach Helber, Sahling; w = 4 mit Schritt 2 entspricht bei einer Maschine ihrer ressourcenorientierten Zerlegung, w = 6 ist eigene Festlegung) ist für Losgrößenplanung (CLSP: wie viel in welcher Periode produzieren, mit Rüstzeiten): ein Zeitfenster aus **w Perioden** gleitet über den Horizont, "
         "die Rüst-Binären außerhalb sind auf den Inkumbenten festgelegt, die Mengen bleiben frei; jedes Fenster ist ein Teil-MIP. Das reicht nur, wenn das Zeitbudget **mindestens einen vollständigen Durchgang** erlaubt."
     )
     fo = R.fo_summary(t, int(fo_w))
@@ -458,7 +461,7 @@ st.markdown(
 | Annahme | Was passiert, wenn sie verletzt ist | Wer setzt an |
 |---|---|---|
 | **Der Inkumbent ist gut genug, dass Festhalten sinnvoll ist** | Ist er schwach, stimmen LP und Inkumbent in wenigen Binären überein; sind sie dagegen schon optimal, gibt es nichts zu verbessern (Nenner der Lücke null). | Stück „Primalheuristiken“: `primalheuristiken-demo` |
-| **Das Optimum bleibt im Teilraum** | Festhalten und Local Branching können es abschneiden; das Teil-MIP ist nur im Teilraum optimal. Dann bleibt der Wert hinter dem Optimum, ohne dass das Verfahren es merkt. | Exakte Fixierung mit Cutoff (anderes Stück der Reihe) |
+| **Das Optimum bleibt im Teilraum** | Festhalten und Local Branching können es abschneiden; das Teil-MIP ist nur im Teilraum optimal. Dann bleibt der Wert hinter dem Optimum, ohne dass das Verfahren es merkt. | Exakte Fixierung nach reduzierten Kosten (anderes Stück der Reihe) |
 | **Das Zeitbudget reicht für das Verfahren** | Zu kurz: das Fixieren hat zu wenige Teil-MIPs, Fix-and-Optimize keinen vollständigen Durchgang. Das Vorzeichen des Vergleichs kann mit dem Budget kippen (siehe E1). | – |
 | **Wenige Instanzen genügen** | Auf vier Instanzen sieht ein Verfahren besser aus als auf vierzehn (E3). | – |
 | **Eine Löserversion** | Gemessen mit `highspy` 1.16.1; andere Versionen und Löser (Gurobi, CPLEX, SCIP) haben andere Heuristiken und können anders ausgehen. | – |
@@ -482,7 +485,7 @@ with st.expander("⚠️ Annahmen, Grenzen und bekannte Probleme"):
 
 **Grenzen**
 * Der Bezug der Lücke ist nur auf einem Teil der Instanzen das bewiesene Optimum ({bez_txt}), sonst der beste bekannte Wert; dann ist die Lücke eine Untergrenze der wahren Lücke.
-* Vom Löser allein ist nur `mip_heuristic_effort` abgestimmt (0,5 als eigene Zeile); Schnitte, Presolve und die Heuristikschalter nicht. Der Löser enthält laut seiner Dokumentation selbst RINS und RENS (nicht nachgeprüft, nicht abgeschaltet).
+* Beim Löser allein ist nur `mip_heuristic_effort` variiert (0,5 als eigene Zeile); Schnitte, Presolve und die Heuristikschalter nicht. Der Löser hat selbst RINS und RENS (`mip_heuristic_run_rins`, `mip_heuristic_run_rens`, im Quelltext von HiGHS 1.16.1 standardmäßig an); die Demo schaltet sie nicht ab.
 * Eine Löserversion, ein Zeitbudget je Aufgabe, ein Rechner (Windows); Linux und andere Versionen sind nicht gemessen. Bei einem anderen Budget kann das Vorzeichen des Vergleichs kippen (E1, 5 s).
 * Fix-and-Optimize nur auf einem Instanztyp (CLSP 60×24), nur Fenster 4 und 6. Ein Zufallskern gegen reduzierte Kosten (primal gegen dual) ist nicht gemessen.
 * Der Zusammenhang zwischen schlechter Startlösung und dem Rückstand des Zufalls ist eine Korrelation, kein Ursachenbeweis.
@@ -532,9 +535,13 @@ with st.expander("📐 Mathematische Formulierung"):
     )
     st.markdown(
         """
-**Literatur (aus der Literatur, Zusammenfassung gelesen).** Fischetti, Lodi: Local Branching, Mathematical Programming 98, 2003. Danna, Rothberg, Le Pape: Exploring relaxation induced neighborhoods to improve MIP solutions,
-Mathematical Programming 102, 2005. Helber, Sahling: A fix-and-optimize approach for the multi-level capacitated lot sizing problem, International Journal of Production Economics 123, 2010.
-Rothberg: An evolutionary algorithm for polishing mixed integer programming solutions, INFORMS Journal on Computing 19, 2007. Die Originalartikel liegen hier nicht im Volltext vor; die Messungen dieser Seite sind eigene.
+**Gelesen.** Berthold, Primal Heuristics for Mixed Integer Programs, Diplomarbeit TU Berlin, 2006 (Abschnitte 4.1 und 4.2: Local Branching, RINS). Fischetti, Lodi, Salvagnin, Just MIP it! (Abschnitt 3.1: die Local-Branching-Zeile).
+Helber, Sahling, A Fix-and-Optimize Approach for the Multi-Level Capacitated Lot Sizing Problem, Vorfassung als Diskussionspapier 393 der Universität Hannover, 2008 (Abschnitt 3; dort der mehrstufige Fall, hier der einstufige).
+
+**Nur zitiert.** Danna, Rothberg, Le Pape, Exploring relaxation induced neighborhoods to improve MIP solutions, Mathematical Programming 102, 2005 (nach Berthold). Fischetti, Lodi, Local Branching, Mathematical Programming 98, 2003 (nach Fischetti u. a.).
+Helber, Sahling, Zeitschriftenfassung in International Journal of Production Economics 123, 2010. Rothberg, An evolutionary algorithm for polishing mixed integer programming solutions, INFORMS Journal on Computing 19, 2007 (nach Berthold, der den ILOG-Bericht von 2005 beschreibt).
+
+Die Messungen dieser Seite sind eigene.
         """
     )
 
